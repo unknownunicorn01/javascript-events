@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .mouseOver{
+      background-color: rgb(0, 34, 255);
+      color: white;
+      height: 80px;
+      width:160px;
+    }
+  </style>
+</head>
+<body>
+  <p>
+    <b>EVENT</b>
+    <BR>
+    we call events to some changes.
+    <br>
+    eg: chicking, double clicking, regenstring to an event or any event occure is known event.
+    <br>
+    <br>
+    Changing of state is known event.
+    <br>
+    Events are fired to notifycode of "interesting changes" that may affect code exicution
+    <br>
+    like:
+    <br>
+    <li>Mouse event(lick, double chick, etc)</li>
+    <li>Keybord event(keypress, keyup, keydown)</li>
+    <li>Form event(submit etc)</li>
+    <li>Print event and many more</li>
+    <br><br>
+    event example:
+    <br>
+    <button id="hi">
+      click me i time!
+    </button>
+    <br>
+    example of double click:
+    <br>
+    <button ondblclick="console.log('Good Morning again'); alert('Good Morning Again')">
+      click me 2 times!
+    </button>
+    <br>
+    example when you hover mouse over this div:
+    <br>
+    <div class="mouseOver">  
+      ONMOUSEOVER.
+    </div>
+    <br>
+    <br>
+     if i write js class in button and in js both js one will be prioritise
+     <br>
+     you can't write same function like onclick twice because it will overwrtie it.
+     <br>
+     <br>
+     <b>EVENT OBJECT</b>
+     <BR>
+      it is tha special object which has details about the event.
+      <br>
+      all event handeler have access to event object's methods and properties.
+      <br>
+      <br>
+      we can get additional info of event from our function by console.log {evt,evt.type,evt.target.evt.clientX,evt.clientY};
+      <br>
+      
+  </p>
+
+  <script src="1event.js"></script>
+</body>
+</html>

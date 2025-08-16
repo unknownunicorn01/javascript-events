@@ -1,0 +1,71 @@
+.heading{
+  font-size:25px;
+
+}
+.red{
+  display: inline-block;
+  background-color: red;
+  width: 85px;
+  height: 85px;
+  margin: 50px 10px 10px 40px;
+    text-align: center;
+  line-height: 85px;
+}
+.red:hover{
+  opacity: 0.7;
+}
+.blue{
+    display: inline-block;
+  background-color: blue;
+  width: 85px;
+  height: 85px;
+  margin: 50px 10px 10px 10px;
+    text-align: center;
+      line-height: 85px;
+}
+.blue:hover{
+  opacity: 0.7;
+}
+.green{
+    display: inline-block;
+  background-color: green;
+  width: 85px;
+  height: 85px;
+  margin: 50px 10px 10px 10px;
+    text-align: center;
+      line-height: 85px;
+}
+.green:hover{
+  opacity: 0.7;
+}
+.yellow{
+    display: inline-block;
+  background-color: yellow;
+  width: 85px;
+  height: 85px;
+  margin: 50px 10px 10px 10px;
+    text-align: center;
+      line-height: 85px;
+}
+.yellow:hover{
+  opacity: 0.7;
+}
+.orange{
+    display: inline-block;
+  background-color: orange;
+  width: 85px;
+  height: 85px;
+  margin: 50px 10px 10px 10px;
+  text-align: center;
+    line-height: 85px;
+}
+.orange:hover{
+  opacity: 0.7;
+}
+
+.red, .blue, .green, .yellow, .orange {
+  transition: opacity 0.3s ease;
+  cursor: pointer;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
